@@ -1,0 +1,45 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+
+footer {
+    padding: 0px max(120px, calc(50% - 720px));
+    background-color: var(--background-color-header);
+    color: white;
+    height: 128px;
+    width: 100%;
+    position: sticky;
+    top: 0;
+    display: flex;
+
+
+
+}
+
+footer a {
+    color: rgba(248, 245, 235, 1);
+    text-decoration: none;
+
+    font-family: 'Arima';
+
+}
+
+.footer-info {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+
+}
+
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    align-items: center;
+}

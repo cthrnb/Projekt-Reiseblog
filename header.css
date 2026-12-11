@@ -1,0 +1,48 @@
+html {
+    font-size: 16px;
+}
+
+
+main {
+    padding: 0px max(120px, calc(50% - 720px));
+
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+
+.header {
+    padding: 0px max(120px, calc(50% - 720px));
+    background-color: var(--background-color-header);
+    height: 128px;
+    width: 100%;
+    z-index: 100;
+    top: 0;
+    display: flex;
+
+}
+
+.header-content {
+    display: flex;
+}
+
+.header a {
+    color: rgba(248, 245, 235, 1);
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-family: 'Arima';
+    font-weight: 700;
+}
+
+
+.header-nav {
+    padding-left: 102px;
+    display: flex;
+    gap: 72px;
+    align-items: center;
+}
