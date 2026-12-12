@@ -21,10 +21,10 @@ main {
     background-color: var(--background-color-header);
     height: 128px;
     width: 100%;
-    
     top: 0;
     display: flex;
     z-index: 100;
+
 }
 
 .header-content {
@@ -89,6 +89,9 @@ main {
     width: 300px;
     color: rgba(84, 55, 13, 1);
     text-align: start;
+    flex-direction: column;
+    justify-content: right;
+    align-items: end;
 
 
 }
@@ -111,3 +114,54 @@ main {
     justify-content: center;
 }
 
+.Circle {
+    background-color: #4EA487;
+    border-radius: 100%;
+    width: 160px;
+    height: 160px;
+    margin-left: 350px;
+    margin-top: 100px;
+    position: absolute;
+    top: 50%;
+
+}
+
+.Circle>img {
+    height: 160px;
+    width: 160px;
+    position: absolute;
+    padding: 20px;
+
+
+}
+
+
+.Circle>img.turkey-flage {
+    width: 50px;
+    height: 50px;
+    padding: 0;
+
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+}
+
+
+.text-turkey {
+
+
+    animation: circle-text-rotation 3s linear forwards infinite;
+}
+
+
+@keyframes circle-text-rotation {
+    0% {
+        transform: rotate(0deg);
+    }
+
+    100% {
+        transform: rotate(360deg);
+    }
+
+}
