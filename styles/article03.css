@@ -167,4 +167,5 @@ p {
 
 .statistics-container {
     display: flex;
+    gap: 60px;
 }
