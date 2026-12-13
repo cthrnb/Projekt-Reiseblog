@@ -1,3 +1,8 @@
+html {
+    font-size: 16px;
+}
+
+
 * {
     margin: 0;
     padding: 0;
@@ -25,7 +30,7 @@ footer a {
     color: rgba(248, 245, 235, 1);
     text-decoration: none;
 
-    font-family: 'Arima';
+    font-family: 'planquin', sans-serif;
 
 }
 
@@ -33,6 +38,7 @@ footer a {
     display: flex;
     align-items: center;
     gap: 16px;
+
 
 }
 
@@ -42,4 +48,23 @@ footer a {
     justify-content: space-between;
     width: 100%;
     align-items: center;
+}
+
+.footer-info p {
+    font-size: 1.125rem;
+    color: white;
+}
+
+.social_media {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+}
+
+.footer-legal-links {
+    margin-left: 24px;
+}
+
+.cookie-preferences{
+    margin-left: 24px;
 }

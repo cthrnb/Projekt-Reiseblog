@@ -1,0 +1,110 @@
+@font-face {
+    font-display: swap;
+    font-family: 'Palanquin';
+    font-style: normal;
+    font-weight: 400;
+    src: url('./assets/fonts/palanquin-v17-latin-regular.woff2') format('woff2');
+
+}
+
+
+@font-face {
+    font-display: swap;
+    font-family: 'arima';
+    font-style: normal;
+    font-weight: 600;
+    src: url('./assets/fonts/arima-v7-latin-700.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'arima';
+    font-style: normal;
+    font-weight: 600;
+    src: url('./assets/fonts/arima-v7-latin-regular.woff2') format('woff2');
+}
+
+
+
+
+.Content {
+    height: 2220px;
+    width: 100%;
+    display: flex;
+    flex-direction: row-reverse;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 32px;
+
+
+}
+
+.Frame-one {
+    width: 902px;
+    height: 210px;
+
+}
+
+p {
+    color: #4EA487;
+    font-family: 'Palanquin';
+    font-size: 40px;
+    font-weight: 600;
+
+
+}
+
+h3 {
+    color: #F1C953;
+    font-family: 'arima';
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.text-one {
+    color: black;
+    font-family: 'Palanquin';
+    font-size: 28px;
+    font-weight: 400;
+
+
+}
+
+.autor-info {
+    width: 300px;
+    height: 400px;
+    background-color: #4EA48733;
+    border-radius: 16px;
+
+}
+
+
+
+h1 {
+
+    color: black;
+    font-family: arima;
+    font-size: 18px;
+    font-weight: 700;
+    display: flex;
+    justify-content: center;
+
+}
+
+.autor-info>P {
+    color: black;
+    font-family: 'Palanquin';
+    font-size: 16px;
+    font-weight: 400;
+    display: flex;
+    justify-content: center;
+}
+
+
+.autor-info>img {
+    width: 100px;
+    height: 100px;
+    display: block;
+    margin: 0 auto;
+    padding-top: 10px;
+}
