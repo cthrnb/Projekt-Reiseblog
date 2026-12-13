@@ -117,10 +117,7 @@ body {
 }
 
 
-.content {
-    display: flex;
-    justify-content: center;
-}
+
 
 .Circle {
     background-color: #4EA487;
@@ -159,9 +156,172 @@ body {
 .text-turkey {
 
 
-    animation: circle-text-rotation 3s linear forwards infinite;
+    animation: circle-text-rotation 8s linear forwards infinite;
 }
 
+.header-highlights {
+    display: flex;
+    align-items: center;
+    font-size: 3.25rem;
+    font-family: 'Arima';
+    font-weight: 700;
+    color: rgba(78, 164, 135, 1);
+    justify-content: center;
+    margin-top: 120px;
+    gap: 8px;
+}
+
+.header-highlights img {
+    height: 48px;
+    width: 48px;
+}
+
+
+.section-highlights p {
+    color: rgba(84, 55, 13, 1);
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
+    font-weight: 500;
+    line-height: 110%;
+    text-align: center;
+}
+
+.slider-a {
+    position: relative;
+    background-color: black;
+
+    height: 533px;
+    border-top-right-radius: 100px;
+
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    margin-top: 88px;
+    overflow: hidden;
+}
+
+.slider-a input {
+    appearance: none;
+    z-index: 2;
+    width: 28px;
+    height: 28px;
+    background-color: white;
+    border-radius: 15px;
+    margin-left: 23px;
+    margin-bottom: 30px;
+}
+
+.slider-a input:checked{
+    width: 40px;
+    border-radius: 20px;
+    background-color: rgba(241, 201, 83, 1);
+}
+
+.slider-a-wrapper{
+    z-index: 1;
+
+    position: absolute;
+    display: flex;
+
+    width: 400%;
+    height: 100%;
+    left: 0;
+
+    transition: all 1s ease-in-out;
+}
+
+.slider-a-element {
+    width: calc(100%/4);
+    height: 100%;
+}
+
+.element-one {
+    background-image: url(../assets/img/beach.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.element-two {
+    background-image: url(../assets/img/copenhagen.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.element-three {
+    background-image: url(../assets/img/pattaya.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+.element-four {
+    background-image: url(../assets/img/mount-fuji.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+/* .slider-a input[value ="one"]:checked ~.slider-a-wrapper{
+    transform: translateX(calc(150%/4));
+}
+.slider-a input[value ="two"]:checked ~.slider-a-wrapper{
+    transform: translateX(calc(12.5%));
+}
+.slider-a input[value ="three"]:checked ~.slider-a-wrapper{
+    transform: translateX(calc(-50%/4));
+}
+
+ .slider-a input[value ="four"]:checked ~.slider-a-wrapper{
+    transform: translateX(calc(-150%/4));
+}  */
+
+.slider-a input[value ="one"]:checked ~.slider-a-wrapper {
+    transform: translateX(0%);
+}
+
+.slider-a input[value ="two"]:checked ~.slider-a-wrapper {
+    transform: translateX(-25%); 
+}
+
+.slider-a input[value ="three"]:checked ~.slider-a-wrapper {
+    transform: translateX(-50%); 
+}
+
+.slider-a input[value ="four"]:checked ~.slider-a-wrapper {
+    transform: translateX(-75%); 
+}
+
+.slider-element-text{
+    background-color: rgb(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+    width: 880px;
+    height: 230px;
+
+    display: flex;
+    flex-direction: column;
+    margin-left: 40px;
+    margin-top: 60px;
+    gap: 8px;
+    padding: 16px 24px;
+}
+
+.slider-element-text h3{
+    color: white;
+    font-size: 3rem;
+    font-family: 'Palanquin';
+    font-weight: 600;
+    line-height: 100%;
+}
+
+.slider-element-text p{
+    color: white;
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
+    font-weight: 400;
+    line-height: 110%;
+}
 
 @keyframes circle-text-rotation {
     0% {
