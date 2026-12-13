@@ -92,9 +92,6 @@ html {
     text-align: center;
 }
 
-p {
-    color: #54370D;
-}
 
 .article1-stats {
     display: flex;
@@ -121,11 +118,136 @@ p {
     display: flex;
     flex-direction: column;
     gap: 64px;
+    text-align: center;
 }
+
 .carousel img {
     height: 440px;
     width: 300px;
     object-fit: cover;
     border-radius: 16px;
     box-shadow: -9px 5px 20px 5px rgba(0, 0, 0, 0.25);
+}
+.carousel h3{
+    font-size: 2rem;
+    font-family: 'Arima';
+    font-weight: 600;
+}
+
+.carousel-imgages{
+    display: flex;
+}
+
+.main-text p,li{
+    font-size: 24px;
+    font-family: 'Palanquin';
+    font-weight: 400;
+}
+
+.main-text{
+    font-size: 24px;
+    font-family: 'Palanquin';
+    font-weight: 400;
+}
+
+.beaches-list {
+    list-style-position: outside;
+    margin: 0 auto; 
+    padding: 50px 100px;
+}
+
+.beaches-list ol {
+    padding-top: 20px;
+    padding-left: 40px;
+}
+.tips-section{
+    margin: 60px 20px;;
+}
+
+.pro-tips-banner{
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 66px;
+    width: fit-content;
+    padding: 35px 20px;
+    margin-bottom: -20px;
+    gap:10px;
+    background-color: rgba(78, 164, 135, 1);
+    border-radius: 10px;
+    transform: rotate(-13.67deg);
+}
+
+.pro-tips-banner p{
+    color: rgba(241, 201, 83, 1);
+    font-size: 34px;
+    font-family: 'Palanquin';
+    font-weight: 700;
+}
+
+.pro-tips-banner img{
+    width: 50px;
+    height: 50px;
+    transform: rotate(10deg);
+}
+
+.pro-tips-box {
+    background-color: rgba(78, 164, 135, 0.2);
+    border-radius: 30px;
+    padding: 26px 16px 24px 16px;
+    margin: 0 47px;
+    line-height: 120%;
+}
+
+.pro-tips-list {
+    margin: 0;
+    padding-left: 1.5em; 
+    list-style-position: outside;
+    color: rgba(61, 61, 61, 1);
+}
+
+.pro-tips-list li {
+    padding-left: 0.25em; 
+}
+
+.follow-for-more h4{
+    font-family: 'Arima';
+    font-weight: 500;
+    line-height: 120%;
+    text-align: center;
+    color: rgba(84, 55, 13, 1);
+}
+
+.follow-for-more{
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+    gap: 24px;
+    width: 493px
+}
+
+
+.share-button{
+    display: flex;
+    background-color: rgba(78, 164, 135, 1);
+    border-radius: 40px;
+    height: 48px;
+    gap: 8px;
+    padding: 0px 24px ;
+    align-items: center;
+}
+
+.share-arrow{
+    position:absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.share-button p{
+    font-family: 'Arima';
+    font-size: 24px;
+    color: rgba(241, 201, 83, 1);
 }
