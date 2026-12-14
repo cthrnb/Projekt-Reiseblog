@@ -69,6 +69,7 @@ main {
     display: flex;
     gap: 32px;
 }
+
 .article2-stat {
     display: flex;
     align-items: center;
@@ -126,38 +127,133 @@ p {
     width: 120px;
     height: 120px;
 }
-.video img{
+
+.video img {
     width: 930px;
     height: 520px;
 }
 
 
 .text1 {
-  font-family: 'Palanquin', sans-serif;
-  font-size: 24px;
-  line-height: 1.2; 
-  font-weight: 400;
-  color: #333;
+    font-family: 'Palanquin', sans-serif;
+    font-size: 24px;
+    line-height: 1.2;
+    font-weight: 400;
+    color: #333;
 }
 
 .text1 p {
-  margin: 0 0 20px 0;
+    margin: 0 0 20px 0;
 }
 
 .text1 ul {
-  margin: 0 0 20px 0;
-  padding-left: 36px; 
-  list-style-type: disc;
+    margin: 0 0 20px 0;
+    padding-left: 36px;
+    list-style-type: disc;
 }
 
 .text1 li {
-  margin-bottom: 8px; 
+    margin-bottom: 8px;
 }
 
 .text1 li:last-child {
-  margin-bottom: 0;
+    margin-bottom: 0;
 }
 
 .text1 strong {
-  font-weight: 700;
+    font-weight: 700;
+}
+
+
+.tips-section {
+    margin: 60px 20px;
+    ;
+}
+
+.pro-tips-banner {
+    z-index: 50;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 66px;
+    width: fit-content;
+    padding: 35px 20px;
+    margin-bottom: -20px;
+    gap: 10px;
+    background-color: rgba(78, 164, 135, 1);
+    border-radius: 10px;
+    transform: rotate(-13.67deg);
+}
+
+.pro-tips-banner p {
+    color: rgba(241, 201, 83, 1);
+    font-size: 34px;
+    font-family: 'Palanquin';
+    font-weight: 700;
+}
+
+.pro-tips-banner img {
+    width: 50px;
+    height: 50px;
+    transform: rotate(10deg);
+}
+
+.pro-tips-box {
+    background-color: rgba(78, 164, 135, 0.2);
+    border-radius: 30px;
+    padding: 26px 16px 24px 16px;
+    margin: 0 47px;
+    line-height: 120%;
+}
+
+.pro-tips-list {
+    margin: 0;
+    padding-left: 1.5em;
+    list-style-position: outside;
+    color: rgba(61, 61, 61, 1);
+}
+
+.pro-tips-list li {
+    padding-left: 0.25em;
+}
+
+.follow-for-more h4 {
+    font-family: 'Arima';
+    font-weight: 500;
+    line-height: 120%;
+    text-align: center;
+    color: rgba(84, 55, 13, 1);
+}
+
+.follow-for-more {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin: 40px auto;
+    gap: 24px;
+    width: 493px
+}
+
+
+.share-button {
+    display: flex;
+    background-color: rgba(78, 164, 135, 1);
+    border-radius: 40px;
+    height: 48px;
+    gap: 8px;
+    padding: 0px 24px;
+    align-items: center;
+}
+
+.share-arrow {
+    position: absolute;
+    left: 0;
+    bottom: 0;
+}
+
+.share-button p {
+    font-family: 'Arima';
+    font-size: 24px;
+    color: rgba(241, 201, 83, 1);
 }
