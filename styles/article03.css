@@ -201,6 +201,7 @@ button {
     padding: 8px;
     border-radius: 40px;
     width: 160px;
+    border: 0;
 
 
 }
@@ -209,6 +210,11 @@ button {
     display: flex;
     align-items: flex-end;
     gap: 40px;
+}
+
+
+.btn img{
+     transform: rotate(-10deg);
 }
 
 .share-btn {
