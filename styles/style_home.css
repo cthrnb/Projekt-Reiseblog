@@ -419,6 +419,10 @@ input {
 
 }
 
+.input-name-email > div {
+    flex: 1;
+}
+
 
 .input-name-email {
     display: flex;
