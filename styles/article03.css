@@ -187,4 +187,10 @@ p {
 
 .follow-for-more h4{
     line-height: 100%;
+    text-align: center;
+    font-family: 'Arima';
+    font-size: 1.5rem;
+    font-weight: 500;
+    Color: rgba(84, 55, 13, 1);
+
 }
