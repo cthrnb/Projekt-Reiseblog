@@ -458,6 +458,13 @@ label {
 
 }
 
+
+.section-contact-form{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
 @keyframes circle-text-rotation {
     0% {
         transform: rotate(0deg);
