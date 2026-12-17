@@ -461,8 +461,13 @@ label {
 
 .section-contact-form{
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
+}
+
+.agree-privacy{
+display: flex;
 }
 
 @keyframes circle-text-rotation {
