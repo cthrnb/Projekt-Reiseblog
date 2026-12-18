@@ -257,13 +257,14 @@ li {
 }
 
 .follow-for-more h4 {
-    font-family: 'Arima';
-    font-weight: 500;
-    line-height: 120%;
+    line-height: 100%;
     text-align: center;
-    color: rgba(84, 55, 13, 1);
-}
+    font-family: 'Arima';
+    font-size: 1.5rem;
+    font-weight: 500;
+    Color: rgba(84, 55, 13, 1);
 
+}
 .follow-for-more {
     position: relative;
     display: flex;
@@ -275,24 +276,73 @@ li {
 }
 
 
-.share-button {
+.btn{
     display: flex;
-    background-color: rgba(78, 164, 135, 1);
-    border-radius: 40px;
-    height: 48px;
-    gap: 8px;
-    padding: 0px 24px;
+    align-items: flex-end;
+    gap: 40px;
+}
+
+
+.btn img{
+     transform: rotate(-10deg);
+}
+
+.share-button-box{
+    display: none;
+}
+
+.share-btn {
+    display: flex;
     align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background-color: rgba(78, 164, 135, 1);
+    padding: 8px;
+    border-radius: 40px;
+    width: 160px;
+    border: 0;
+}
+.share-button-box:checked ~ .share-button-clicked {
+    display: block;
 }
 
-.share-arrow {
-    position: absolute;
-    left: 0;
-    bottom: 0;
+.share-button-box:checked ~ .share-btn img{
+    display: none;
 }
 
-.share-button p {
-    font-family: 'Arima';
-    font-size: 24px;
+.share-btn p {
     color: rgba(241, 201, 83, 1);
+    font-family: 'Arima';
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+.share-button-clicked{
+    display: flex;
+    gap: 10px;
+    display: none;
+}
+
+.share-extended{
+    display: flex;
+    align-items: center;
+    gap:5px;
+}
+
+.share-extended img {
+    height: 32px;
+}
+
+.share-links a{
+    display: flex;
+    flex-direction: column;
+    color: rgba(78, 164, 135, 1);
+    font-family: 'Arima';
+    font-weight: 600;
+    line-height: 120%;
+}
+
+.share-btn:active{
+    .share-button-clicked{
+        visibility: visible;
+    }
 }
