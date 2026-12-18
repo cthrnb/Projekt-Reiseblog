@@ -271,20 +271,24 @@ li {
     flex-direction: column;
     align-items: center;
     margin: 40px auto;
-    gap: 24px;
+    gap: 48px;
     width: 493px
 }
 
 
 .btn{
     display: flex;
-    align-items: flex-end;
-    gap: 40px;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 8px;
 }
 
 
-.btn img{
-     transform: rotate(-10deg);
+.btn > img{
+     transform: rotate(-5deg);
+     position: absolute;
+     top: 35px;
+     left: 35px;
 }
 
 .share-button-box{
@@ -295,6 +299,7 @@ li {
     display: flex;
     align-items: center;
     justify-content: center;
+    
     gap: 8px;
     background-color: rgba(78, 164, 135, 1);
     padding: 8px;
@@ -306,8 +311,13 @@ li {
     display: block;
 }
 
+
 .share-button-box:checked ~ .share-btn img{
     display: none;
+}
+
+.share-button-box:checked ~ .share-btn{
+    width: 100px;
 }
 
 .share-btn p {
@@ -318,6 +328,7 @@ li {
 }
 .share-button-clicked{
     display: flex;
+    justify-content: end;
     gap: 10px;
     display: none;
 }
@@ -330,6 +341,7 @@ li {
 
 .share-extended img {
     height: 32px;
+    width: 32px;
 }
 
 .share-links a{
@@ -339,10 +351,4 @@ li {
     font-family: 'Arima';
     font-weight: 600;
     line-height: 120%;
-}
-
-.share-btn:active{
-    .share-button-clicked{
-        visibility: visible;
-    }
 }
