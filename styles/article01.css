@@ -21,6 +21,13 @@ body {
 
 }
 
+p {
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
+    font-weight: 400;
+    line-height: 120%;
+}
+
 .content {
     display: flex;
     flex-direction: column;
@@ -45,7 +52,7 @@ body {
 
 .landing-section-article1-left p {
 
-    font-size: 32px;
+    font-size: 2rem;
     color: #54370D;
     font-family: 'Palanquin';
     font-weight: 400;
@@ -59,14 +66,14 @@ body {
 
 .landing-section-article1-left h3 {
     color: #4EA487;
-    font-size: 40px;
+    font-size: 2.5rem;
     font-family: 'Palanquin';
 }
 
 
 .landing-section-article1 h2 {
     color: #F1C953;
-    font-size: 64px;
+    font-size: 4rem;
     line-height: 120%;
     margin-bottom: 8px;
 }
@@ -85,25 +92,28 @@ body {
 }
 
 .article1-author p {
-    font-size: 16px;
+    font-size: 1rem;
     font-family: 'Palanquin';
     font-weight: 400;
     line-height: 120%;
+    color: rgba(84, 55, 13, 1);
 }
 
 .article1-author h3 {
-    font-size: 18px;
+    font-size: 1.125rem;
     font-family: 'Arima';
     font-weight: 700;
     text-align: center;
+    color: rgba(84, 55, 13, 1);
 }
 
 .article1-author h4 {
-    font-size: 18px;
+    font-size: 1.125rem;
     font-family: 'Arima';
     line-height: 120%;
     font-weight: 400;
     text-align: center;
+    color: rgba(84, 55, 13, 1);
 }
 
 
@@ -124,7 +134,7 @@ body {
 }
 
 .article1-stat p {
-    font-size: 16px;
+    font-size: 1rem;
 
 }
 
@@ -145,6 +155,7 @@ body {
     font-size: 2rem;
     font-family: 'Arima';
     font-weight: 600;
+    color: rgba(84, 55, 13, 1);
 }
 
 .carousel-wrapper {
@@ -182,16 +193,16 @@ body {
 
 .main-text p,
 li {
-    font-size: 24px;
+    font-size: 1.5rem;
     font-family: 'Palanquin';
     font-weight: 400;
+    line-height: 120%;
 }
 
-.main-text {
-    font-size: 24px;
-    font-family: 'Palanquin';
-    font-weight: 400;
+b {
+    font-family: inherit;
 }
+
 
 .beaches-list {
     list-style-position: outside;
@@ -206,7 +217,6 @@ li {
 
 .tips-section {
     margin: 60px 20px;
-    ;
 }
 
 .pro-tips-banner {
@@ -226,7 +236,7 @@ li {
 
 .pro-tips-banner p {
     color: rgba(241, 201, 83, 1);
-    font-size: 34px;
+    font-size: 2.125rem;
     font-family: 'Palanquin';
     font-weight: 700;
 }
@@ -256,99 +266,82 @@ li {
     padding-left: 0.25em;
 }
 
+
+
 .follow-for-more h4 {
     line-height: 100%;
     text-align: center;
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 500;
-    Color: rgba(84, 55, 13, 1);
-
+    color: rgba(84, 55, 13, 1);
 }
-.follow-for-more {
-    position: relative;
+
+.btn {
     display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 40px auto;
-    gap: 48px;
-    width: 493px
+    align-items: flex-end;
+    gap: 24px;
 }
 
-
-.btn{
-    display: flex;
-    align-items: center;
-    justify-content: flex-end;
-    gap: 8px;
+.curved-arrow {
+    transform: rotate(-10deg);
+    margin-left: 60px;
 }
 
-
-.btn > img{
-     transform: rotate(-5deg);
-     position: absolute;
-     top: 35px;
-     left: 35px;
-}
-
-.share-button-box{
-    display: none;
+.share-button-box {
+    visibility: hidden;
 }
 
 .share-btn {
     display: flex;
     align-items: center;
     justify-content: center;
-    
     gap: 8px;
     background-color: rgba(78, 164, 135, 1);
-    padding: 8px;
     border-radius: 40px;
-    width: 160px;
-    border: 0;
-}
-.share-button-box:checked ~ .share-button-clicked {
-    display: block;
+    padding: 8px 24px;
+    cursor: pointer;
 }
 
-
-.share-button-box:checked ~ .share-btn img{
-    display: none;
-}
-
-.share-button-box:checked ~ .share-btn{
-    width: 100px;
-}
-
-.share-btn p {
+.share-btn span {
     color: rgba(241, 201, 83, 1);
     font-family: 'Arima';
     font-weight: bold;
     font-size: 1.5rem;
 }
-.share-button-clicked{
-    display: flex;
-    justify-content: end;
-    gap: 10px;
-    display: none;
+
+.share-button-clicked {
+    visibility: hidden;
 }
 
-.share-extended{
+.share-button-box:checked ~ .share-button-clicked {
+    visibility: visible;
+    margin-right: 40px;
+}
+
+.share-extended {
     display: flex;
-    align-items: center;
-    gap:5px;
 }
 
 .share-extended img {
-    height: 32px;
-    width: 32px;
+    object-fit: none;
 }
 
-.share-links a{
+.share-links {
     display: flex;
     flex-direction: column;
-    color: rgba(78, 164, 135, 1);
+    gap: 10px;
+}
+
+.share-links a {
     font-family: 'Arima';
+    font-size: 18px;
     font-weight: 600;
     line-height: 120%;
+    color: rgba(78, 164, 135, 1);
+    text-decoration: underline;
+}
+
+.share-button-box:checked ~ .share-btn img {
+    display: none;
 }
