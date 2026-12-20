@@ -133,8 +133,17 @@ main {
     color: rgba(84, 55, 13, 1);
 }
 
-p {
-    color: #54370D;
+
+
+
+
+.main-text p,
+li {
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
+    font-weight: 400;
+    line-height: 120%;
+    color: rgba(61, 61, 61, 1);
 }
 
 .article2-author img {
@@ -231,7 +240,12 @@ p {
 
 .text1 li {
     margin-bottom: 8px;
+
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
 }
+
+
 
 .text1 li:last-child {
     margin-bottom: 0;
@@ -239,6 +253,7 @@ p {
 
 .text1 strong {
     font-weight: 700;
+    font-family: inherit;
 }
 
 
@@ -281,6 +296,9 @@ p {
     padding: 26px 16px 24px 16px;
     margin: 0 47px;
     line-height: 120%;
+    font-size: 24px;
+    font-family: 'Palanquin';
+    font-weight: 400;
 }
 
 .pro-tips-list {
@@ -295,23 +313,13 @@ p {
 }
 
 .follow-for-more h4 {
-    font-family: 'Arima';
-    font-weight: 500;
-    line-height: 120%;
+    line-height: 100%;
     text-align: center;
-    color: rgba(84, 55, 13, 1);
+    font-family: 'Arima';
+    font-size: 1.5rem;
+    font-weight: 500;
+    Color: rgba(84, 55, 13, 1);
 }
-
-.follow-for-more {
-    position: relative;
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    margin: 40px auto;
-    gap: 24px;
-    width: 493px
-}
-
 
 .btn {
     display: flex;
@@ -324,15 +332,12 @@ p {
     margin-left: 60px;
 }
 
-.share-button-box {
-    visibility: hidden;
-}
-
 .share-btn {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
+
     background-color: rgba(78, 164, 135, 1);
     border-radius: 40px;
     padding: 8px 24px;
@@ -346,26 +351,22 @@ p {
     font-size: 1.5rem;
 }
 
+.input-share {
+    visibility: hidden;
+}
+
 .share-button-clicked {
     visibility: hidden;
 }
 
-.share-button-box:checked~.share-button-clicked {
+.input-share:checked~.share-button-clicked {
     visibility: visible;
     margin-right: 40px;
 }
 
-.share-extended {
-    display: flex;
-}
-
-.share-extended img {
-    object-fit: none;
-}
-
 .share-links {
-    display: flex;
     flex-direction: column;
+    display: flex;
     gap: 10px;
 }
 
@@ -378,11 +379,17 @@ p {
     text-decoration: underline;
 }
 
-.share-button-box:checked~.share-btn img {
-    display: none;
+.share-extended {
+    display: flex;
 }
 
+.share-extended img {
+    object-fit: none;
+}
 
+.input-share:checked~.share-btn img {
+    display: none;
+}
 
 
 @media screen and (max-width: 767px) {
