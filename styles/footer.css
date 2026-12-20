@@ -82,11 +82,43 @@ footer a {
 
 /* mobile nav bar */
 
-.mobile-nav{
+.mobile-nav {
+    visibility: hidden;
     background-color: rgba(241, 201, 83, 1);
+    padding: 24px 25px;
+    position: fixed;
+
+    bottom: 0px;
+    left: 0;
+    right: 0;
+
+    display: flex;
+    justify-content: center;
 
 }
 
+
+.mobile-icons {
+    display: flex;
+    gap: 48px;
+
+}
+
+
+
+/* responive mobile navigation */
+
+@media screen and (max-width:870px) {
+    .mobile-nav {
+        visibility: visible;
+    }
+
+    footer {
+        position: relative;
+        margin-bottom: 85px;
+    }
+
+}
 
 /* responsive design */
 
