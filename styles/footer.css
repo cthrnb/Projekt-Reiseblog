@@ -53,6 +53,7 @@ footer a {
 .footer-info p {
     font-size: 1.125rem;
     color: white;
+    font-family: 'Palanquin';
 }
 
 .social_media {
@@ -73,6 +74,11 @@ footer a {
     display: flex;
     gap: 8px;
 }
+
+.footer-copyright img {
+    object-fit: none;
+}
+
 
 
 /* responsive design */
@@ -118,7 +124,7 @@ footer a {
 
 
 
-    .media-icons{
+    .media-icons {
         width: 24px;
         height: 24px;
     }
@@ -126,5 +132,24 @@ footer a {
     .img-youtube {
         width: 30px;
         height: 24px;
+    }
+}
+
+
+@media screen and (min-width: 370px) and (max-width: 560px) {
+    footer {
+        padding: 32px;
+    }
+}
+
+
+@media screen and (max-width: 369px) {
+    footer {
+        padding: 16px;
+
+    }
+
+    .footer-info {
+        gap: 0px;
     }
 }

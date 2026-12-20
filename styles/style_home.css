@@ -266,19 +266,7 @@ body {
     background-position: center;
 }
 
-/* .slider-a input[value ="one"]:checked ~.slider-a-wrapper{
-    transform: translateX(calc(150%/4));
-}
-.slider-a input[value ="two"]:checked ~.slider-a-wrapper{
-    transform: translateX(calc(12.5%));
-}
-.slider-a input[value ="three"]:checked ~.slider-a-wrapper{
-    transform: translateX(calc(-50%/4));
-}
 
- .slider-a input[value ="four"]:checked ~.slider-a-wrapper{
-    transform: translateX(calc(-150%/4));
-}  */
 
 .slider-a input[value="one"]:checked~.slider-a-wrapper {
     transform: translateX(0%);
