@@ -68,3 +68,63 @@ footer a {
 .cookie-preferences {
     margin-left: 24px;
 }
+
+.footer-copyright {
+    display: flex;
+    gap: 8px;
+}
+
+
+/* responsive design */
+
+@media screen and (max-width: 1000px) {
+
+    footer {
+        align-items: center;
+    }
+
+    .footer-container {
+        align-items: flex-end;
+    }
+
+    .footer-info {
+        flex-direction: column-reverse;
+        gap: 8px;
+    }
+
+    .footer-legal-links {
+        display: flex;
+        flex-direction: column;
+        margin-left: 0;
+        gap: 8px;
+    }
+
+    .cookie-preferences {
+        margin-left: 0px;
+    }
+
+    .footer-info p {
+        font-size: 1rem;
+
+    }
+
+    footer a {
+        font-size: 1rem;
+    }
+}
+
+
+@media screen and (max-width: 760px) {
+
+
+
+    .media-icons{
+        width: 24px;
+        height: 24px;
+    }
+
+    .img-youtube {
+        width: 30px;
+        height: 24px;
+    }
+}
