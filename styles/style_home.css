@@ -180,9 +180,9 @@ body {
 }
 
 .pages-slide {
-    z-index: 5 ;
+    z-index: 5;
     top: 0;
-    left:0;
+    left: 0;
     width: 100%;
     height: 100%;
     position: absolute;
@@ -343,6 +343,8 @@ body {
 }
 
 .faq-question {
+    color: rgba(84, 55, 13, 1);
+
     height: 61px;
     display: flex;
     justify-content: space-between;
@@ -382,6 +384,9 @@ details>summary {
     font-family: 'Palanquin';
     font-weight: 500;
     line-height: 120%;
+    color: rgba(84, 55, 13, 1);
+
+
 }
 
 
@@ -447,14 +452,14 @@ label {
 }
 
 
-.section-contact-form{
+.section-contact-form {
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
 }
 
-.agree-privacy{
+.agree-privacy {
     display: flex;
     margin-top: 16px;
     align-items: center;
@@ -462,15 +467,15 @@ label {
     gap: 8px;
 }
 
- .privacy-wrapper{
+.privacy-wrapper {
     display: flex;
     text-align: center;
     gap: 8px;
-} 
+}
 
 .agree-privacy input[type="checkbox"] {
     appearance: none;
-    
+
     margin: auto;
     height: 24px;
     width: 24px;
@@ -489,6 +494,7 @@ label {
     background-image: url(../assets/img/check.png);
     background-size: contain;
     background-position: center;
+    background-repeat: no-repeat;
 }
 
 .privacy-wrapper a {
@@ -507,15 +513,15 @@ button {
 
 }
 
-.btn{
+.btn {
     display: flex;
     align-items: flex-end;
     gap: 40px;
 }
 
 
-.btn img{
-     transform: rotate(-10deg);
+.btn img {
+    transform: rotate(-10deg);
 }
 
 .share-btn {
@@ -532,7 +538,8 @@ button {
     font-weight: bold;
     font-size: 1.5rem;
 }
-.privacy-section{
+
+.privacy-section {
     display: flex;
     flex-direction: column;
     justify-content: center;
