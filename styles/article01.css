@@ -138,12 +138,26 @@ p {
 
 }
 
-.carousel {
+.carousel-input {
     display: flex;
-    flex-direction: column;
-    gap: 64px;
-    text-align: center;
+    flex-direction: row;
+
+    justify-content: center;
+    align-items: center;
+    align-content: center;
+    width: 100%;
+    max-width: 343px;
+    margin-top: 40px;
+
 }
+
+.carousel-wrapper {
+    display: flex;
+    justify-content: center;
+    order: -1;
+    flex-basis: 100%;
+}
+
 
 .carousel img {
     object-fit: cover;
@@ -158,9 +172,24 @@ p {
     color: rgba(84, 55, 13, 1);
 }
 
-.carousel-wrapper {
-    display: flex;
+.carousel input {
+    /* display: none; */
+    appearance: none;
+    z-index: 200;
+    width: 28px;
+    height: 28px;
+    background-color: rgba(78, 164, 135, 0.3);
+    border-radius: 15px;
+    margin: 0 5px;
+    margin-top: 50px;
 }
+
+.carousel-input input:checked {
+    width: 40px;
+    border-radius: 20px;
+    background-color: rgba(78, 164, 135, 1);
+}
+
 
 .carousel-slider-element {
     z-index: 1;
@@ -181,9 +210,9 @@ p {
 }
 
 .carousel-slider-element:hover {
-  z-index: 2;
-  transform: rotateY(0deg) translateX(0px);
-  margin: 0 60px;
+    z-index: 2;
+    transform: rotateY(0deg) translateX(0px);
+    margin: 0 60px;
 }
 
 .carousel-slider-element:hover~.carousel-slider-element {
@@ -315,7 +344,7 @@ b {
     visibility: hidden;
 }
 
-.share-button-box:checked ~ .share-button-clicked {
+.share-button-box:checked~.share-button-clicked {
     visibility: visible;
     margin-right: 40px;
 }
@@ -343,6 +372,126 @@ b {
     text-decoration: underline;
 }
 
-.share-button-box:checked ~ .share-btn img {
+.share-button-box:checked~.share-btn img {
     display: none;
+}
+
+@media screen and (max-width: 870px) {
+
+    main {
+        padding: 0px max(20px, calc(50% - 435px));
+        flex: 1;
+        width: 100%;
+    }
+
+
+    .landing-section-article1 {
+        display: flex;
+        flex-direction: column;
+        margin-top: 24px;
+    }
+
+    .landing-section-article1-left h3 {
+        font-size: 1.25rem;
+    }
+
+    .landing-section-article1 h2 {
+        font-size: 2rem;
+    }
+
+    .landing-section-article1-left p {
+        font-size: 1.125rem;
+    }
+
+
+
+    .article1-author {
+        width: 100%;
+    }
+
+    .article1-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+}
+
+@media screen and (max-width: 1023px) {
+    .carousel {
+        width: 100%;
+    }
+
+    .carousel h3 {
+        text-align: center;
+    }
+
+    .carousel-input {
+        flex-wrap: wrap;
+        width: 100%;
+        max-width: 560px;
+        margin: 40px auto 0;
+        padding: 0;
+        overflow: hidden;
+    }
+
+    .carousel-wrapper {
+        justify-content: flex-start;
+        min-width: 0;
+        padding-left: calc(50% - 140px);
+        transition: all 1s ease-in-out;
+    }
+
+    .carousel-slider-element {
+        flex-shrink: 0;
+        margin: 10px -25px;
+        transform: perspective(800px) rotateY(20deg) scale(0.8);
+        transition: transform 0.5s ease-in-out;
+    }
+
+
+    .carousel-input input[value="one"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(1) {
+        transform: scale(1);
+    }
+
+    .carousel-input input[value="two"]:checked~.carousel-wrapper {
+        transform: translateX(-280px);
+    }
+
+    .carousel-input input[value="two"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(2) {
+        transform: scale(1);
+    }
+
+    .carousel-input input[value="three"]:checked~.carousel-wrapper {
+        transform: translateX(-560px);
+    }
+
+    .carousel-input input[value="three"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(3) {
+        transform: scale(1);
+    }
+
+    .carousel-input input[value="four"]:checked~.carousel-wrapper {
+        transform: translateX(-840px);
+    }
+
+    .carousel-input input[value="four"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(4) {
+        transform: scale(1);
+    }
+
+    .carousel-input input[value="five"]:checked~.carousel-wrapper {
+        transform: translateX(-1100px);
+    }
+
+    .carousel-input input[value="five"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(5) {
+        transform: scale(1);
+    }
+
+    .carousel-input input[value="one"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(1)~.carousel-slider-element,
+    .carousel-input input[value="two"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(2)~.carousel-slider-element,
+    .carousel-input input[value="three"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(3)~.carousel-slider-element,
+    .carousel-input input[value="four"]:checked~.carousel-wrapper .carousel-slider-element:nth-child(4)~.carousel-slider-element {
+        transform: perspective(800px) rotateY(-20deg) scale(0.8);
+    }
+
+
 }
