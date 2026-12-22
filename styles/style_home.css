@@ -62,7 +62,6 @@ body {
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
-    max-width: 1440px;
     width: 100%;
     height: 570px;
     position: relative;
@@ -70,13 +69,17 @@ body {
 
 }
 
-.section_one img {
+/* .section_one img {
     width: 500px;
     height: 600px;
     object-fit: inherit;
     width: 50%;
+} */
 
-
+.bg-yellow {
+    width: 100%;
+    height: 100%;
+    display: block;
 }
 
 
@@ -117,12 +120,31 @@ body {
     border-radius: 100%;
     width: 160px;
     height: 160px;
+    position: absolute;
+    right: 15%;
+    bottom: 20%;
+    transform: translateY(50px);
+}
+
+.yellow-container {
+    position: relative;
+    width: 50%;
+    height: 600px;
+}
+
+
+
+/* .Circle {
+    background-color: #4EA487;
+    border-radius: 100%;
+    width: 160px;
+    height: 160px;
     margin-left: 350px;
     margin-top: 100px;
     position: absolute;
     top: 50%;
 
-}
+} */
 
 .Circle>img {
     height: 160px;
@@ -553,6 +575,214 @@ button {
 
     100% {
         transform: rotate(360deg);
+    }
+
+}
+
+@media screen and (min-width: 1076px) and (max-width: 1400px) {
+    .Cappadocia h3 {
+        font-size: 2.5rem;
+    }
+
+    .Cappadocia p {
+        font-size: 1.5rem;
+    }
+}
+
+@media screen and (min-width: 631px) and (max-width: 1075px) {
+    .Cappadocia h3 {
+        display: none;
+    }
+
+    .Cappadocia p {
+        display: none;
+    }
+
+    .bg-yellow {
+        transform: scaleY(0.5) translateY(-300px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle {
+        width: 132px;
+        height: 132px;
+        transform: translateY(-190px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle>img.turkey-flage {
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+    }
+
+    .Circle>img {
+        height: 132px;
+        width: 132px;
+        position: absolute;
+        padding: 15px;
+    }
+}
+
+
+@media screen and (max-width: 630px) {
+
+    main {
+        padding: 0px;
+    }
+
+    .Cappadocia h3 {
+        display: none;
+    }
+
+    .Cappadocia p {
+        display: none;
+    }
+
+    h3 {
+        font-size: 2.5rem;
+    }
+
+    .section-highlights>p {
+        display: none;
+    }
+
+    .slider-a {
+        margin-top: 32px;
+    }
+
+    .header-sections img {
+        height: 32px;
+        width: 32px;
+    }
+
+    .section-highlights {
+        padding: 0 24px;
+    }
+
+    .accordeon {
+        padding: 0 24px;
+    }
+
+    .faq-question {
+        font-size: 1rem;
+        margin: 10px 0;
+        line-height: 120%;
+    }
+
+    .text-contact {
+        display: none;
+    }
+
+    .input-name-email {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .contact-form {
+        width: unset;
+    }
+
+    .slider-element-text {
+        width: fit-content;
+        height: fit-content;
+        margin-left: 20px;
+        margin-top: 88px;
+        margin-right: 20px;
+    }
+    
+    label{
+     margin-top: 32px;
+    }
+
+    .slider-element-text h3 {
+        font-size: 1.75rem;
+    }
+
+    .slider-element-text p {
+        text-align: left;
+        font-size: 1.25rem;
+    }
+
+    .bg-yellow {
+        transform: scaleY(0.5) translateY(-300px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle {
+        width: 132px;
+        height: 132px;
+        transform: translateY(-190px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle>img.turkey-flage {
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+    }
+
+    .Circle>img {
+        height: 132px;
+        width: 132px;
+        position: absolute;
+        padding: 15px;
+    }
+
+}
+
+@media screen and (max-width: 450px) {
+
+    main {
+        padding: 0px;
+    }
+
+    .Cappadocia h3 {
+        display: none;
+    }
+
+    .Cappadocia p {
+        display: none;
+    }
+
+    .bg-yellow {
+        transform: scaleY(0.5) translateY(-300px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle {
+        width: 132px;
+        height: 132px;
+        transform: translateY(-190px) translateX(50px);
+        transition: transform 0.5s ease-in-out;
+    }
+
+    .Circle>img.turkey-flage {
+        width: 50px;
+        height: 50px;
+        padding: 5px;
+
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+
+    }
+
+    .Circle>img {
+        height: 132px;
+        width: 132px;
+        position: absolute;
+        padding: 15px;
     }
 
 }

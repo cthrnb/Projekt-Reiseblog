@@ -3,10 +3,10 @@ html {
 }
 
 
-main {
+/* main {
     padding: 0px max(120px, calc(50% - 720px));
 
-}
+} */
 
 * {
     margin: 0;
@@ -78,13 +78,14 @@ main {
 
 
 @media screen and (max-width:870px) {
+   
     .header-nav {
         display: none;
     }
 
-    .header{
+    .header {
         justify-content: center;
     }
 
-  
+
 }
