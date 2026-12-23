@@ -179,6 +179,7 @@ main {
 .statistics-container {
     display: flex;
     gap: 80px;
+    max-width: 100%;
 }
 
 .statistics-container h3 {
@@ -190,6 +191,7 @@ main {
 
 .statistics-container article {
     display: flex;
+    align-items: center;
     flex-direction: column;
 }
 
@@ -199,10 +201,10 @@ main {
     flex: 1;
 }
 
-.statics-article {
+/* .statics-article {
     max-width: 520px;
 }
-
+ */
 /* ---------- Follow & Share ---------- */
 
 .follow-for-more h4 {
@@ -302,7 +304,34 @@ span {
     }
 
     .content {
-        gap: 48px;
+        gap: 32px;
+    }
+
+
+    .headline-rain-diagram {
+        font-size: 1.25rem;
+    }
+
+    .statistics-container h3 {
+        font-size: 1.25rem;
+    }
+
+    p {
+        font-size: 1rem;
+    }
+
+    .statistics-container
+ {
+
+    gap: 32px;
+
+}
+
+
+    .statistics-container p {
+
+        font-size: 1rem;
+
     }
 
     .landing-section-article1 {
@@ -331,6 +360,28 @@ span {
         display: flex;
         flex-wrap: wrap;
         gap: 8px;
+    }
+
+
+    .rain-diagram {
+        width: 345px;
+        max-width: 100%;
+        height: auto;
+        border-radius: 30px;
+
+    }
+
+
+    .beach-and-hotel-diagram {
+        width: 345px;
+        height: 310px;
+        border-radius: 30px;
+
+    }
+
+    .statistics-container img {
+        max-width: 100%;
+        height: auto;
     }
 
     .follow-for-more h4 {
