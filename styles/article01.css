@@ -321,7 +321,6 @@ span{
 
 .curved-arrow {
     transform: rotate(-10deg);
-    margin-left: 60px;
 }
 
 .small-arrow {
@@ -352,7 +351,6 @@ span{
 
 .share-button-clicked {
     visibility: hidden;
-    display: none;
 }
 
 .share-button-box:checked~.share-button-clicked {
@@ -564,6 +562,10 @@ span{
     .share-button-box:checked~.share-btn img {
         display: inline;
     }
+
+    .share-extended {
+    display: none;
+}
 
 
 }

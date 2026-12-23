@@ -314,7 +314,7 @@ body {
     background-color: rgb(255, 255, 255, 0.1);
     backdrop-filter: blur(5px);
     width: 880px;
-    height: 230px;
+    height: fit-content;
 
     display: flex;
     flex-direction: column;
@@ -725,6 +725,24 @@ button {
 
     .privacy-section {
         padding: 10px 0;
+    }
+
+    .slider-element-text {
+        width: fit-content;
+        height: fit-content;
+        margin-left: 20px;
+        margin-top: 88px;
+        margin-right: 20px;
+        
+    }
+
+    .slider-element-text h3 {
+        font-size: 2rem;
+    }
+
+    .slider-element-text p {
+        text-align: left;
+        font-size: 1.5rem;
     }
 }
 
