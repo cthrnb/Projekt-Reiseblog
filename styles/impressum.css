@@ -10,7 +10,7 @@
     flex-direction: column;
     align-items: center;
     justify-content: center;
-      margin-top: 80px;
+    margin-top: 80px;
 }
 
 body {
@@ -25,4 +25,13 @@ body {
     border-radius: 30px;
     padding: 32px;
     background-color: var(--background-color-header)
+}
+
+p{
+    font-family: 'Palanquin';
+    line-height: 120%;
+}
+
+h3{
+    margin-top: 24px;
 }

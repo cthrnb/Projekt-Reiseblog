@@ -1,5 +1,6 @@
 html {
     font-size: 16px;
+    scroll-behavior: smooth;
 }
 
 
@@ -233,6 +234,7 @@ body {
     border-radius: 15px;
     margin-left: 23px;
     margin-bottom: 30px;
+    cursor: pointer;
 }
 
 .slider-a input:checked {
@@ -334,6 +336,7 @@ body {
     font-family: 'Palanquin';
     font-weight: 400;
     line-height: 110%;
+    text-align: left;
 }
 
 
@@ -357,6 +360,7 @@ body {
 .faq-item {
     background-color: rgba(241, 201, 83, 1);
     border-radius: 12px;
+    cursor: pointer;
 }
 
 .faq-item img {
@@ -440,7 +444,7 @@ input {
     font-family: 'Palanquin';
     font-size: 1.5rem;
     color: rgba(78, 164, 135, 1);
-
+    cursor: pointer;
 
 }
 
@@ -552,6 +556,7 @@ button {
     justify-content: center;
     gap: 8px;
     margin-top: 40px;
+    cursor: pointer;
 }
 
 .share-btn p {
@@ -795,6 +800,7 @@ button {
         margin-left: 20px;
         margin-top: 88px;
         margin-right: 20px;
+        
     }
 
     .slider-element-text h3 {

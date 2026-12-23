@@ -1,8 +1,3 @@
-html {
-    font-size: 16px;
-    scroll-behavior: smooth;
-}
-
 * {
     margin: 0;
     padding: 0;
@@ -10,11 +5,22 @@ html {
     scroll-behavior: smooth;
 }
 
+html {
+    font-size: 16px;
+    scroll-behavior: smooth;
+}
+
+main {
+    padding: 0px max(120px, calc(50% - 720px));
+    flex: 1;
+    width: 100%;
+}
+
 body {
-    margin: 0;
     min-height: 100vh;
     display: flex;
     flex-direction: column;
+    align-items: center;
 }
 
 p {
@@ -24,18 +30,14 @@ p {
     line-height: 120%;
 }
 
-main {
-    flex: 1;
-}
-
 .content {
     display: flex;
     flex-direction: column;
     align-items: center;
-
     gap: 64px;
-
 }
+
+/* -------- Kopfbereich -------- */
 
 .landing-section-article2 {
     display: flex;
@@ -49,29 +51,28 @@ main {
 .landing-section-article2-left {
     display: flex;
     flex-direction: column;
-    gap: 32px
-}
-
-.landing-section-article2-left h3 {
-    color: #4EA487;
-    font-size: 2.5rem;
-    font-family: 'Palanquin'
-}
-
-.landing-section-article2-left h2 {
-    color: #F1C953;
-    font-size: 4rem;
-    line-height: 120%;
-    margin-bottom: 8px;
+    gap: 32px;
 }
 
 .landing-section-article2-left p {
-
     font-size: 2rem;
     color: #54370D;
     font-family: 'Palanquin';
     font-weight: 400;
     line-height: 120%;
+}
+
+.landing-section-article2-left h3 {
+    color: #4EA487;
+    font-size: 2.5rem;
+    font-family: 'Palanquin';
+}
+
+.landing-section-article2 h2 {
+    color: #F1C953;
+    font-size: 4rem;
+    line-height: 120%;
+    margin-bottom: 8px;
 }
 
 .article2-stats {
@@ -91,8 +92,7 @@ main {
 }
 
 .article2-stat p {
-    font-size: 16px;
-
+    font-size: 1rem;
 }
 
 .article2-author {
@@ -106,6 +106,11 @@ main {
     border-radius: 30px;
     padding: 16px;
     gap: 16px;
+}
+
+.article2-author img {
+    width: 120px;
+    height: 120px;
 }
 
 .article2-author p {
@@ -133,11 +138,9 @@ main {
     color: rgba(84, 55, 13, 1);
 }
 
+/* -------- Text -------- */
 
-
-
-
-.main-text p,
+.main-text,
 li {
     font-size: 1.5rem;
     font-family: 'Palanquin';
@@ -146,16 +149,46 @@ li {
     color: rgba(61, 61, 61, 1);
 }
 
-.article2-author img {
-    width: 120px;
-    height: 120px;
+.text1 {
+    color: #3D3D3D;
+    font-family: 'Palanquin';
+    font-weight: 400;
+    font-size: 1.5rem;
+    line-height: 120%;
 }
+
+.text1 p {
+    margin: 0 0 20px 0;
+}
+
+.text1 ul {
+    margin: 0 0 20px 0;
+    padding-left: 36px;
+    list-style-type: disc;
+}
+
+.text1 li {
+    margin-bottom: 8px;
+    font-size: 1.5rem;
+    font-family: 'Palanquin';
+}
+
+.text1 li:last-child {
+    margin-bottom: 0;
+}
+
+.text1 strong {
+    font-weight: 700;
+    font-family: inherit;
+}
+
+/* -------- Video -------- */
 
 .video {
     position: relative;
     width: 100%;
     max-width: 930px;
-    height: 520px;
+    aspect-ratio: 16 / 9;
     margin: 0 auto;
     border-radius: 36px;
     overflow: hidden;
@@ -165,21 +198,25 @@ li {
     display: none;
 }
 
+.video iframe,
 .video-cover {
     position: absolute;
     inset: 0;
-    z-index: 2;
-    cursor: pointer;
-    display: block;
+    width: 100%;
+    height: 100%;
+    border: 0;
 }
 
-.video-thumb,
-.video iframe {
+.video-cover {
+    z-index: 2;
+    cursor: pointer;
+}
+
+.video-thumb {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border: 0;
-    display: block;
 }
 
 .play-btn {
@@ -215,51 +252,10 @@ li {
     display: none;
 }
 
-
-.text1 {
-
-    color: #3D3D3D;
-    font-family: 'Palanquin';
-    font-weight: 400;
-    font-size: 24px;
-    line-height: 120%;
-
-
-}
-
-.text1 p {
-    margin: 0 0 20px 0;
-
-}
-
-.text1 ul {
-    margin: 0 0 20px 0;
-    padding-left: 36px;
-    list-style-type: disc;
-}
-
-.text1 li {
-    margin-bottom: 8px;
-
-    font-size: 1.5rem;
-    font-family: 'Palanquin';
-}
-
-
-
-.text1 li:last-child {
-    margin-bottom: 0;
-}
-
-.text1 strong {
-    font-weight: 700;
-    font-family: inherit;
-}
-
+/* -------- Pro Tips -------- */
 
 .tips-section {
     margin: 60px 20px;
-    ;
 }
 
 .pro-tips-banner {
@@ -296,9 +292,6 @@ li {
     padding: 26px 16px 24px 16px;
     margin: 0 47px;
     line-height: 120%;
-    font-size: 24px;
-    font-family: 'Palanquin';
-    font-weight: 400;
 }
 
 .pro-tips-list {
@@ -312,13 +305,15 @@ li {
     padding-left: 0.25em;
 }
 
+/* -------- Follow / Share -------- */
+
 .follow-for-more h4 {
     line-height: 100%;
     text-align: center;
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 500;
-    Color: rgba(84, 55, 13, 1);
+    color: rgba(84, 55, 13, 1);
 }
 
 .btn {
@@ -332,12 +327,19 @@ li {
     margin-left: 60px;
 }
 
+.small-arrow {
+    display: none;
+}
+
+.input-share {
+    visibility: hidden;
+}
+
 .share-btn {
     display: flex;
     align-items: center;
     justify-content: center;
     gap: 8px;
-
     background-color: rgba(78, 164, 135, 1);
     border-radius: 40px;
     padding: 8px 24px;
@@ -351,10 +353,6 @@ li {
     font-size: 1.5rem;
 }
 
-.input-share {
-    visibility: hidden;
-}
-
 .share-button-clicked {
     visibility: hidden;
 }
@@ -364,9 +362,17 @@ li {
     margin-right: 40px;
 }
 
-.share-links {
-    flex-direction: column;
+.share-extended {
     display: flex;
+}
+
+.share-extended img {
+    object-fit: none;
+}
+
+.share-links {
+    display: flex;
+    flex-direction: column;
     gap: 10px;
 }
 
@@ -379,173 +385,153 @@ li {
     text-decoration: underline;
 }
 
-.share-extended {
-    display: flex;
-}
-
-.share-extended img {
-    object-fit: none;
-}
-
 .input-share:checked~.share-btn img {
     display: none;
 }
 
+/* -------- Tablet und Handy -------- */
 
-@media screen and (max-width: 767px) {
+@media screen and (min-width: 320px) and (max-width: 870px) {
 
-    .header-nav {
-        display: none;
-    }
-
-    .header {
-        position: static;
+    main {
+        padding: 0px max(20px, calc(50% - 435px));
+        flex: 1;
         width: 100%;
-        height: 70px;
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        overflow: hidden;
-    }
-
-
-
-    .header-content,
-    .header-content a {
-        display: flex;
-        justify-content: center;
-        align-items: center;
-        height: 100%;
-    }
-
-    main.content,
-    .content {
-        width: 100%;
-        max-width: 100%;
-        display: flex;
-        flex-direction: column;
-        gap: 20px;
-        padding: 0 16px;
-        overflow-x: hidden;
     }
 
     .landing-section-article2 {
-        width: 100%;
-        max-width: 100%;
         display: flex;
         flex-direction: column;
-        gap: 20px;
-    }
-
-
-    .landing-section-article2-left,
-    .landing-section-article2-right,
-    .landing-section-article2>div {
-        width: 100%;
-        max-width: 100%;
-        min-width: 0;
-    }
-
-
-    .landing-section-article2 h2 {
-        font-size: 28px;
-        line-height: 1.15;
-        overflow-wrap: break-word;
-    }
-
-    .landing-section-article2 h3 {
-        font-size: 18px;
-        line-height: 1.3;
-    }
-
-
-    .article2-stats {
-        display: grid;
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-        gap: 10px 12px;
-        width: 100%;
-    }
-
-
-    .content img,
-    .content video,
-    .content iframe {
-        max-width: 100%;
-        height: auto;
-    }
-
-
-
-    .tips-section {
-        position: relative;
-        width: 100%;
-        padding-top: 22px;
         margin-top: 24px;
     }
 
-    .pro-tips-banner {
-        position: relative;
-        z-index: 2;
-        display: inline-flex;
-        align-items: center;
+    .landing-section-article2-left h3 {
+        font-size: 1.25rem;
+    }
+
+    .landing-section-article2 h2 {
+        font-size: 2rem;
+    }
+
+    .landing-section-article2-left p {
+        font-size: 1.125rem;
+    }
+
+    .article2-author {
+        width: 100%;
+    }
+
+    .article2-stats {
+        display: flex;
+        flex-wrap: wrap;
         gap: 8px;
-        margin-left: 8px;
-        margin-bottom: -16px;
-        padding: 8px 16px;
+    }
+
+    .main-text,
+    li,
+    .text1 p,
+    .text1 li {
+        font-size: 1rem;
+    }
+
+    .video {
+        height: auto;
+        aspect-ratio: 16 / 9;
+        border-radius: 20px;
+    }
+
+    .play-btn {
+        width: 64px;
+        height: 64px;
+        border-width: 5px;
+    }
+
+    .play-btn::after {
+        border-width: 12px 0 12px 20px;
+    }
+
+    .tips-section {
+        margin: 20px 0 40px 0;
+    }
+
+    .pro-tips-banner {
+        z-index: 50;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 66px;
+        width: fit-content;
+        padding: 35px 20px;
+        margin-bottom: -5px;
+        gap: 10px;
+        background-color: rgba(78, 164, 135, 1);
         border-radius: 10px;
-        transform: rotate(-6deg);
+        transform: rotate(-13.67deg);
+    }
+
+    .pro-tips-banner p {
+        font-size: 1.75rem;
     }
 
     .pro-tips-banner img {
-        width: 24px;
-        height: 24px;
-        flex-shrink: 0;
+        width: 43px;
+        height: 43px;
     }
 
     .pro-tips-box {
-        width: 100%;
-        padding: 28px 18px 22px 34px;
-        border-radius: 22px;
-        box-sizing: border-box;
         margin: 0;
-    }
-
-    .pro-tips-list {
-        margin: 0;
-        padding-left: 16px;
-        overflow-wrap: break-word;
-    }
-
-    .pro-tips-list li+li {
-        margin-top: 10px;
-    }
-
-
-    .follow-for-more {
-        width: 100%;
-        text-align: center;
-        margin-top: 28px;
     }
 
     .follow-for-more h4 {
-        font-size: 18px;
-        line-height: 1.35;
+        font-size: 1.125rem;
+        margin: 0 20px;
     }
 
     .btn {
-        width: 100%;
         display: flex;
+        align-items: flex-end;
         justify-content: center;
-        margin-top: 12px;
+        gap: 16px;
+        margin-top: 10px;
     }
 
+    .curved-arrow {
+        display: none;
+    }
 
+    .share-btn {
+        margin-left: -30px;
+    }
 
+    .small-arrow {
+        display: block;
+        transform: rotate(-10deg) translateY(-20px);
+        margin-left: 100px;
+        margin-top: 20px;
+    }
 
+    .input-share:checked~.share-button-clicked {
+        visibility: hidden;
+        margin-right: 0;
+    }
 
+    .input-share:checked~.share-btn img {
+        display: inline;
+    }
+}
 
+@media screen and (max-width: 630px) {
+    .video {
+        border-radius: 20px;
+    }
 
+    .play-btn {
+        width: 64px;
+        height: 64px;
+        border-width: 5px;
+    }
 
-
-
+    .play-btn::after {
+        border-width: 12px 0 12px 20px;
+    }
 }
