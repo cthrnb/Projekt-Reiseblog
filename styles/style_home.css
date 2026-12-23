@@ -313,12 +313,12 @@ body {
 .slider-element-text {
     background-color: rgb(255, 255, 255, 0.1);
     backdrop-filter: blur(5px);
-    width: 880px;
     height: fit-content;
 
     display: flex;
     flex-direction: column;
     margin-left: 40px;
+    margin-right: 40px;
     margin-top: 60px;
     gap: 8px;
     padding: 16px 24px;
@@ -949,3 +949,4 @@ button {
     }
 
 }
+
