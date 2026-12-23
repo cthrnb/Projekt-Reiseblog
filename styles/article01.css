@@ -298,11 +298,15 @@ b {
     padding-left: 0.25em;
 }
 
+span{
+    display: block;
+}
 
 
 .follow-for-more h4 {
     line-height: 100%;
     text-align: center;
+    
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 500;
@@ -348,6 +352,7 @@ b {
 
 .share-button-clicked {
     visibility: hidden;
+    display: none;
 }
 
 .share-button-box:checked~.share-button-clicked {
@@ -525,15 +530,16 @@ b {
 
     .follow-for-more h4 {
         font-size: 1.125rem;
-        margin: 0 20px;
     }
 
     .btn {
         display: flex;
         align-items: flex-end;
         justify-content: center;
+        width: fit-content;
         gap: 16px;
-        margin-top: 10px;
+        margin: 10px 20px 0 20px;
+        /* margin-top: 10px; */
     }
 
     .curved-arrow {
@@ -547,7 +553,6 @@ b {
     .small-arrow {
         display: block;
         transform: rotate(-10deg) translateY(-20px);
-        margin-left: 100px;
         margin-top: 20px;
     }
 
