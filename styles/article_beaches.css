@@ -12,6 +12,7 @@ html {
 main {
     padding: 0px max(120px, calc(50% - 720px));
     flex: 1;
+    width: 100%;
 }
 
 body {
@@ -298,7 +299,7 @@ b {
     padding-left: 0.25em;
 }
 
-span{
+span {
     display: block;
 }
 
@@ -306,7 +307,7 @@ span{
 .follow-for-more h4 {
     line-height: 100%;
     text-align: center;
-    
+
     font-family: 'Arima';
     font-size: 1.5rem;
     font-weight: 500;
@@ -384,6 +385,7 @@ span{
 .share-button-box:checked~.share-btn img {
     display: none;
 }
+
 
 @media screen and (min-width: 320px) and (max-width: 870px) {
 
@@ -564,13 +566,29 @@ span{
     }
 
     .share-extended {
-    display: none;
-}
+        display: none;
+    }
 
 
 }
 
-@media screen and (max-width: 1023px) {
+@media screen and (min-width: 870px) and (max-width: 1023px) {
+    .landing-section-article2-left h3{
+        font-size: 1.75rem;
+    }
+
+    .landing-section-article2 h2 {
+        font-size: 3rem;
+    }
+
+    .landing-section-article2-left p {
+        font-size: 1.5rem;
+    }
+
+    .article2-stat p {
+        font-size: 1rem;
+    }
+
     .carousel {
         width: 100%;
     }
@@ -580,10 +598,11 @@ span{
     }
 
 
-    .carousel-input {
+    .carousel .carousel-input {
         flex-wrap: wrap;
         width: 100%;
-        max-width: 560px;
+        max-width: 700px;
+        transform: none;
         margin: 40px auto 0;
         padding: 0;
         overflow: hidden;
@@ -678,11 +697,11 @@ span{
     }
 
     .carousel-input input[value="four"]:checked~.carousel-wrapper {
-        transform: translateX(-190%);
+        transform: translateX(-196%);
     }
 
     .carousel-input input[value="five"]:checked~.carousel-wrapper {
-        transform: translateX(-250%);
+        transform: translateX(-262%);
     }
 }
 

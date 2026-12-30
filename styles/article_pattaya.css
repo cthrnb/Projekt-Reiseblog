@@ -432,3 +432,21 @@ span {
 
     }
 }
+
+@media screen and (min-width: 870px) and (max-width: 1023px) {
+    .landing-section-article1-left h3{
+        font-size: 1.75rem;
+    }
+
+    .landing-section-article1 h2 {
+        font-size: 3rem;
+    }
+
+    .landing-section-article1-left p {
+        font-size: 1.5rem;
+    }
+
+    .article1-stat p {
+        font-size: 1rem;
+    }
+}

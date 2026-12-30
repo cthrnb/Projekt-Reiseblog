@@ -59,7 +59,7 @@ body {
 .section_one {
 
 
-    background-image: url(../assets/img/cappadocia.jpg);
+    background-image: url(./assets/img/cappadocia.jpg);
     background-position: center;
     background-repeat: no-repeat;
     background-size: cover;
@@ -427,6 +427,25 @@ details>summary {
 
 .faq-question img {
     transition: transform 0.3s ease;
+}
+
+.faq-item {
+    interpolate-size: allow-keywords;
+}
+
+.faq-item::details-content {
+    height: 0;
+    opacity: 0;
+    overflow: hidden;
+    transition:
+        height 0.3s ease,
+        opacity 0.3s ease,
+        content-visibility 0.3s ease allow-discrete;
+}
+
+.faq-item[open]::details-content {
+    height: auto;
+    opacity: 1;
 }
 
 
@@ -951,5 +970,10 @@ button {
         padding: 15px;
     }
 
+    .faq-question {
+        font-size: 1rem;
+        margin: 10px 0;
+        line-height: 120%;
+    }
 }
 

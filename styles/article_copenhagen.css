@@ -538,3 +538,21 @@ li {
         border-width: 12px 0 12px 20px;
     }
 }
+
+@media screen and (min-width: 870px) and (max-width: 1023px) {
+    .landing-section-article2-left h3{
+        font-size: 1.75rem;
+    }
+
+    .landing-section-article2 h2 {
+        font-size: 3rem;
+    }
+
+    .landing-section-article2-left p {
+        font-size: 1.5rem;
+    }
+
+    .article2-stat p {
+        font-size: 1rem;
+    }
+}
