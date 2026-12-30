@@ -212,15 +212,7 @@ p {
     transition: transform 0.4s ease;
 }
 
-.carousel-slider-element:hover {
-    z-index: 2;
-    transform: rotateY(0deg) translateX(0px);
-    margin: 0 60px;
-}
 
-.carousel-slider-element:hover~.carousel-slider-element {
-    transform: perspective(300px) rotateY(-10deg) translateX(0px);
-}
 
 
 .main-text p,
@@ -572,23 +564,8 @@ span {
 
 }
 
-@media screen and (min-width: 870px) and (max-width: 1023px) {
-    .landing-section-article2-left h3{
-        font-size: 1.75rem;
-    }
-
-    .landing-section-article2 h2 {
-        font-size: 3rem;
-    }
-
-    .landing-section-article2-left p {
-        font-size: 1.5rem;
-    }
-
-    .article2-stat p {
-        font-size: 1rem;
-    }
-
+@media screen and (max-width: 1023px) {
+    
     .carousel {
         width: 100%;
     }
@@ -717,5 +694,35 @@ span {
         transform: scale(0.8);
         max-width: 343px;
         margin: 40px auto 0;
+    }
+}
+
+@media screen and (min-width: 871px) and (max-width: 1023px) {
+    .landing-section-article1-left h3 {
+        font-size: 1.75rem;
+    }
+
+    .landing-section-article1 h2 {
+        font-size: 3rem;
+    }
+
+    .landing-section-article1-left p {
+        font-size: 1.5rem;
+    }
+
+    .article1-stat p {
+        font-size: 1rem;
+    }
+}
+
+@media screen and (min-width: 1024px) {
+    .carousel-slider-element:hover {
+        z-index: 2;
+        transform: rotateY(0deg) translateX(0px);
+        margin: 0 60px;
+    }
+
+    .carousel-slider-element:hover~.carousel-slider-element {
+        transform: perspective(300px) rotateY(-10deg) translateX(0px);
     }
 }
